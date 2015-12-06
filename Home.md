@@ -25,3 +25,7 @@
 1. 健康管理
 1. 康复管理
 1. 大病医疗建议
+
+
+let information find user & help them get stuff done!
+在众多用户日常活动信息之下，智能提供精确信息，帮助人们解决问题；
