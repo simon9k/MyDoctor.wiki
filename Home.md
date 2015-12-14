@@ -13,6 +13,7 @@
 
 1. 提高效率、质量
 1. 获得收益：短期+长期+习惯
+1. Prevention better than cure: cost-effectively
 
 ## 1. 方式：
 
